@@ -1,0 +1,6 @@
+{
+  "name": "Virginia Bright Cleaning Services",
+  "description": "Professional Carpet & Deep Cleaning Services in Miami, Florida featuring before & after transformations, gallery, reviews, and quick booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

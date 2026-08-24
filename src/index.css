@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --color-brand-navy: #0e2038;
+  --color-brand-navy-light: #162f52;
+  --color-brand-pink: #ec2776;
+  --color-brand-pink-hover: #d11964;
+  --color-brand-cyan: #0284c7;
+  --color-brand-amber: #f59e0b;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-display);
+}
+
+/* Custom interactive slider styles */
+input[type="range"]::-webkit-slider-thumb {
+  pointer-events: auto;
+}
+
