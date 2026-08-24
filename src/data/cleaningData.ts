@@ -42,8 +42,8 @@ export const BEFORE_AFTER_ITEMS: BeforeAfterItem[] = [
     category: 'oven',
     categoryLabel: 'Oven & Range',
     description: 'Heavily baked-on dark brown grease and carbon residue completely covering the oven door glass and bottom heating cavity, thoroughly restored to crystal-clear glass and spotless racks.',
-    beforeImg: WORK_IMAGES.ovenBefore,
-    afterImg: WORK_IMAGES.ovenAfter,
+    beforeImg: ovenBefore,
+    afterImg: ovenAfter,
     highlights: [
       'Removed thick caked-on grease on oven door glass',
       'Spotless interior cavity, wall enamel & heating floor',
@@ -56,8 +56,8 @@ export const BEFORE_AFTER_ITEMS: BeforeAfterItem[] = [
     category: 'kitchen',
     categoryLabel: 'Kitchen Stovetop',
     description: 'Active foaming degreasing action across heavily splattered black electric stovetop and countertops, restored to a gleaming gloss-black finish with clean burner coils.',
-    beforeImg: WORK_IMAGES.stovetopBefore,
-    afterImg: WORK_IMAGES.stovetopAfter,
+    beforeImg: stovetopBefore,
+    afterImg: stovetopAfter,
     highlights: [
       'Intensive deep-foam degreasing treatment across stovetop',
       'Burner coils and drip pans scrubbed clean of burnt residue',
@@ -84,8 +84,8 @@ export const BEFORE_AFTER_ITEMS: BeforeAfterItem[] = [
     category: 'walls',
     categoryLabel: 'Walls & Trim',
     description: 'Accumulated dust, grime, and dark scuff marks embedded along interior trim ledges and baseboard grooves thoroughly cleaned to bright crisp white.',
-    beforeImg: WORK_IMAGES.wallBefore,
-    afterImg: WORK_IMAGES.wallAfter,
+    beforeImg: wallBefore,
+    afterImg: wallAfter,
     highlights: [
       'Eliminated dust buildup and dark grime from molding groove',
       'Brightened white baseboard paint surfaces',
@@ -100,7 +100,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Spotless Oven Interior & Clear Glass Door',
     category: 'appliances',
     categoryLabel: 'Oven Cleaning',
-    imageUrl: WORK_IMAGES.ovenAfter,
+    imageUrl: ovenAfter,
     caption: 'Crystal-clear glass door and spotless interior enamel following intensive degreasing in Miami.',
     badge: 'Finished Result'
   },
@@ -109,7 +109,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Gloss Black Kitchen Range Top & Burner Coils',
     category: 'kitchen',
     categoryLabel: 'Kitchen Stovetop',
-    imageUrl: WORK_IMAGES.stovetopAfter,
+    imageUrl: stovetopAfter,
     caption: 'High-gloss mirror finish restored to the electric range top, controls, and clean coil burners.',
     badge: 'Finished Result'
   },
@@ -118,7 +118,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Sanitized Microwave Interior & Rotating Glass',
     category: 'appliances',
     categoryLabel: 'Microwave Sanitization',
-    imageUrl: WORK_IMAGES.microwaveAfter,
+    imageUrl: microwaveAfter,
     caption: 'Spotless, bright white interior and sparkling clean turntable plate ready for food prep.',
     badge: 'Finished Result'
   },
@@ -127,7 +127,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Detailed Clean White Wall Baseboard & Ledge',
     category: 'walls',
     categoryLabel: 'Baseboards & Trim',
-    imageUrl: WORK_IMAGES.wallAfter,
+    imageUrl: wallAfter,
     caption: 'Detailed wiping and dust elimination along crown molding and interior baseboard ledges.',
     badge: 'Finished Result'
   },
@@ -136,7 +136,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Active Foaming Scrub & Degreasing Process',
     category: 'kitchen',
     categoryLabel: 'Cleaning In Action',
-    imageUrl: WORK_IMAGES.stovetopBefore,
+    imageUrl: stovetopBefore,
     caption: 'Deep-cleaning powerwash foam lifting stubborn grease and cooktop grime during our process.',
     badge: 'Work in Progress'
   },
@@ -145,7 +145,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Heavy Oven Grease & Carbon Buildup',
     category: 'appliances',
     categoryLabel: 'Oven (Before)',
-    imageUrl: WORK_IMAGES.ovenBefore,
+    imageUrl: ovenBefore,
     caption: 'Oven door glass and interior cavity before deep degreasing treatment.',
     badge: 'Before Treatment'
   },
@@ -154,7 +154,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Microwave Splatters & Stains',
     category: 'appliances',
     categoryLabel: 'Microwave (Before)',
-    imageUrl: WORK_IMAGES.microwaveBefore,
+    imageUrl: microwaveBefore,
     caption: 'Food splatters and baked-on grease inside microwave before detailed sanitization.',
     badge: 'Before Treatment'
   },
@@ -163,7 +163,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Dusty Wall Baseboard Trim',
     category: 'walls',
     categoryLabel: 'Baseboard (Before)',
-    imageUrl: WORK_IMAGES.wallBefore,
+    imageUrl: wallBefore,
     caption: 'Grime and accumulated dust along wall trim prior to detail cleaning.',
     badge: 'Before Treatment'
   }
@@ -182,7 +182,7 @@ export const SERVICES_LIST: ServiceItem[] = [
       'Leaves carpets looking brighter, fresher, and well cared for'
     ],
     idealFor: ['Living rooms & bedrooms', 'Hallways & stairs', 'Rental turnovers', 'Office carpet tiles'],
-    imageUrl: WORK_IMAGES.ovenAfter,
+    imageUrl: ovenAfter,
     iconName: 'Sparkles'
   },
   {
@@ -197,7 +197,7 @@ export const SERVICES_LIST: ServiceItem[] = [
       'Polished exterior dials, chrome coils, and glass surfaces'
     ],
     idealFor: ['Oven interiors & glass', 'Ceramic & coil stovetops', 'Microwaves', 'Kitchen range hoods'],
-    imageUrl: WORK_IMAGES.ovenAfter,
+    imageUrl: ovenAfter,
     iconName: 'Flame'
   },
   {
@@ -212,7 +212,7 @@ export const SERVICES_LIST: ServiceItem[] = [
       'Bathroom tile, fixture, and mirror sanitization'
     ],
     idealFor: ['Move-in / Move-out cleaning', 'Spring & deep seasonal cleaning', 'Apartments & single-family homes'],
-    imageUrl: WORK_IMAGES.stovetopAfter,
+    imageUrl: stovetopAfter,
     iconName: 'Home'
   }
 ];
